@@ -1,0 +1,7 @@
+Model,Validation MAE
+XGBoost Tuned 3,273621.25
+XGBoost,281119.5
+XGBoost Tuned 2,281261.78125
+Random Forest,291111.3483177104
+XGBoost Tuned 1,294910.96875
+Linear Regression,314473.9199006489

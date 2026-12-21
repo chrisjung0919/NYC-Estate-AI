@@ -1,0 +1,32 @@
+# Virtual environment
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Environment variables
+.env
+.streamlit/secrets.toml
+
+# Raw datasets
+data/raw/
+
+# Unnecessary intermediate models
+models/linear_regression.joblib
+models/random_forest.joblib
+models/xgboost.joblib
+
+# Generated HTML files
+outputs/*.html
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+
+# System files
+.DS_Store
+Thumbs.db
