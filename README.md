@@ -82,6 +82,21 @@ Evaluation metrics:
 
 Evaluation results are available in the outputs directory and the Model Insights dashboard.
 
+### Final Model Performance
+
+Selected Model: Tuned XGBoost
+
+| Metric | Result |
+|---|---:|
+| R² Score | 0.6742 |
+| MAE | $290,331.06 |
+| RMSE | $715,434.75 |
+
+The selected model was retrained on 2021–2024
+transactions and evaluated on unseen 2025 data,
+explaining approximately 67.4% of the variation
+in residential property sale prices.
+
 ## Explainable AI
 
 SHAP (SHapley Additive exPlanations) is used to analyze how individual features contribute to model predictions.
