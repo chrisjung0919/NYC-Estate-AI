@@ -385,10 +385,9 @@ elif page == "Market Trends":
 
     st.plotly_chart(
         fig,
-        use_container_width=True
+        use_container_width=True,
+        key="borough_price_map"
     )
-
-    st.plotly_chart(fig, use_container_width=True)
 
     st.caption(
         "Map markers represent borough-level "
