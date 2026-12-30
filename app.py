@@ -369,7 +369,7 @@ elif page == "Market Trends":
         color_continuous_scale="Viridis",
         center={"lat": 40.7128, "lon": -73.95},
         size_max=45,
-        zoom=9,
+        zoom=10,
         height=600,
         map_style="open-street-map",
         title="NYC Borough Price Map"
